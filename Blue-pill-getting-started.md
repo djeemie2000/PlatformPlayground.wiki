@@ -6,7 +6,7 @@ _Note: is this really necessary?_
 * Download the correct bootloader binary, in this case generic_boot20_pc13.bin
   * from https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries 
 * connect USB for power
-* connect serial USB cable to GND, PA_9, Pa_10 TODO TX Rx + color
+* connect serial USB cable to GND, PA_9 to TX (yellow), Pa_10 to RX (orange)
 * Set boot0 to 1 and boot1 to 0 
 * power on
 * start stm demo software and upload boot  
