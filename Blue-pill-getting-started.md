@@ -36,4 +36,7 @@ _Note: is this really necessary?_
 # firmware upload using dfu USB
 * TODO
 
+# hardware
 
+* https://wiki.stm32duino.com/index.php?title=Blue_Pill
+![blue pill pinout](https://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
