@@ -28,6 +28,10 @@ _Note: is this really necessary?_
 * in case not working on platformio serial monitor
   * check baudrate in firmware vs baudrate settings
   * try running arduino gui -> serial monitor
+  * try putty
+    * first set serial settings (115200, com port) in serial tab
+    * select Serial in main tab
+
 
 # firmware upload using dfu USB
 * TODO
