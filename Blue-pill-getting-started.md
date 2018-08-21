@@ -15,6 +15,7 @@ _Note: is this really necessary?_
 # Firmware upload using ST-Link
 
 * connect pins
+* put boot0 jumper to 0 and boot1 to 0 as well
 ** see TODO
 * **never connect USB power and 3V3 power on ST-LINK at the same time! this will kill your blue pill**
 * no need for changes in platform.ini file, default uses st-link
