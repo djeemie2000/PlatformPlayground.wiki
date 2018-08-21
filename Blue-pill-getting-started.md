@@ -1,16 +1,34 @@
-h1. Install bootloader
+#  Install bootloader
 
 _Note: is this really necessary?_
 
+* follow instructions on https://wiki.stm32duino.com/index.php?title=Burning_the_bootloader
+* Download the correct bootloader binary, in this case generic_boot20_pc13.bin
+** from https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries 
 * connect USB for power
 * connect serial USB cable to GND, PA_9, Pa_10 TODO TX Rx + color
 * Set boot0 to 1 and boot1 to 0 
 * power on
-* start stm demo and upload boot...TODO 
-** TODO download from
-* follow instructions on ...
+* start stm demo software and upload boot  
+**  download software from http://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/flasher-stm32.html
 
+# Firmware upload using ST-Link
 
+* connect pins
+** see TODO
+* **never connect USB power and 3V3 power on ST-LINK at the same time! this will kill your blue pill**
+* no need for changes in platform.ini file, default uses st-link
+* in case of LIBUSB_ERROR_NOT_SUPPORTED error, update ST-Link drivers
+** https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html
 
-h1. Serial communication
+# Serial communication
 * install up to date drivers TODO
+* ...
+* in case not working on platformio serial monitor
+** check baudrate in firmware vs baudrate settings
+** try running arduino gui -> serial monitor
+
+# firmware upload using dfu USB
+* TODO
+
+
