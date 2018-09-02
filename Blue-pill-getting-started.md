@@ -1,6 +1,7 @@
 #  Install bootloader
 
 _Note: is this really necessary?_
+Good info on: https://www.techshopbd.com/uploads/product_document/STM32bluepillarduinoguide(1).pdf
 
 * follow instructions on https://wiki.stm32duino.com/index.php?title=Burning_the_bootloader
 * Download the correct bootloader binary, in this case generic_boot20_pc13.bin
