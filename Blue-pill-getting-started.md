@@ -1,7 +1,9 @@
 #  Install bootloader
 
-_Note: is this really necessary?_
+
 Good info on: https://www.techshopbd.com/uploads/product_document/STM32bluepillarduinoguide(1).pdf
+
+_Note: installing a bootloader is not really necessary (just make sure all drivers are up to date_
 
 * follow instructions on https://wiki.stm32duino.com/index.php?title=Burning_the_bootloader
 * Download the correct bootloader binary, in this case generic_boot20_pc13.bin
@@ -22,16 +24,20 @@ Good info on: https://www.techshopbd.com/uploads/product_document/STM32bluepilla
 * no need for changes in platform.ini file, default uses st-link
 * in case of LIBUSB_ERROR_NOT_SUPPORTED error, update ST-Link drivers
   * https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html
+  * need to enter email, then you get a download link
 
 # Serial communication
+
 * install up to date drivers TODO
-* ...
-* in case not working on platformio serial monitor
+  * ??? st.com website ??...
+* in case platformio serial monitor is not working (this happens with atom on windows)
   * check baudrate in firmware vs baudrate settings
-  * try running arduino gui -> serial monitor
+    * recommended to add line in platformio.ini: monitor_speed = 115200
+  * use visual studio code instead of atom
   * try putty
     * first set serial settings (115200, com port) in serial tab
     * select Serial in main tab
+  * try running arduino gui -> serial monitor
 
 
 # firmware upload using dfu USB
