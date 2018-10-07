@@ -45,5 +45,7 @@ _Note: installing a bootloader is not really necessary (just make sure all drive
 
 # hardware
 
+* mbed pinnames:
+ * https://github.com/ARMmbed/mbed-os/tree/master/targets/TARGET_STM/TARGET_STM32F1/TARGET_BLUEPILL_F103C8
 * https://wiki.stm32duino.com/index.php?title=Blue_Pill
 ![blue pill pinout](https://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
