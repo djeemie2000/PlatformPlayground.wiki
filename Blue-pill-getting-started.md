@@ -49,5 +49,7 @@ _Note: installing a bootloader is not really necessary (just make sure all drive
   * https://github.com/ARMmbed/mbed-os/tree/master/targets/TARGET_STM/TARGET_STM32F1/TARGET_BLUEPILL_F103C8
 * **PWM pins: PB_6, PB_7, BP_8, PB_9 cannot be used!** 
   * https://github.com/ARMmbed/mbed-os/blob/master/targets/TARGET_STM/TARGET_STM32F1/TARGET_BLUEPILL_F103C8/PeripheralPins.c
+* mbed pinout : see https://os.mbed.com/users/hudakz/code/STM32F103C8T6_Hello/
+  * ![mbed blue pill pinout](https://os.mbed.com/media/uploads/hudakz/stm32f103c8t6_pinout_voltage01.png)
 * https://wiki.stm32duino.com/index.php?title=Blue_Pill
 ![blue pill pinout](https://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
