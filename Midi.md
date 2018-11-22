@@ -1,10 +1,10 @@
-h1. Midi spec
+# Midi spec
 
 http://www.gweep.net/~prefect/eng/reference/protocol/midispec.html
 
 Used for midi parser implementation.
 
-h1. Midi clock
+# Midi clock
 
 https://www.facebook.com/groups/synthdiy/permalink/10155968457636313/
 
